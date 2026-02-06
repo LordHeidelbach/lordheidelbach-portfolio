@@ -1,0 +1,30 @@
+AuthUserFile /home/duibccez/lordheidelbach.com/.htpasswd
+AuthType Basic
+AuthName "Protected Page"
+
+<Files "låstportfolio.html">
+Require valid-user
+</Files>
+
+<Files "LSD">
+    Require valid-user
+</Files>
+
+<Files "LSD_du_kan_flyve_med_os.mp4">
+   Require valid-user
+</Files>
+
+<Files "Musikhuslogo_2022_RGB-bomærke">
+    Require valid-user
+</Files>
+
+<Files "LSD_du_kan_flyve_med_os.html">
+    Require valid-user
+</Files>
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php82” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php82 .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit
