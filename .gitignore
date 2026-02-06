@@ -1,0 +1,11 @@
+# Følsomme filer
+.htpasswd
+error_log
+
+# Store binære filer (Photoshop, RAW)
+*.psd
+*.CR2
+
+# System filer
+.DS_Store
+Thumbs.db
