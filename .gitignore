@@ -9,6 +9,9 @@ error_log
 *.psd
 *.CR2
 
+# Store zip-filer
+assets/img/HF3/Profilfolder 2023.zip
+
 # System filer
 .DS_Store
 Thumbs.db
